@@ -1,18 +1,8 @@
 {
   "solution": {
     "ember-sortable": {
-      "impact": "patch",
-      "oldVersion": "5.5.1",
-      "newVersion": "5.5.2",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        }
-      ],
-      "pkgJSONPath": "./addon/package.json"
+      "oldVersion": "5.5.2"
     }
   },
-  "description": "## Release (2026-11-17)\n\n* ember-sortable 5.5.2 (patch)\n\n#### :bug: Bug Fix\n* `ember-sortable`\n  * [#698](https://github.com/adopted-ember-addons/ember-sortable/pull/698) Read sortable-item size from layout pixels, not the transformed rect ([@gitKrystan](https://github.com/gitKrystan))\n\n#### Committers: 1\n- Krystan HuffMenne ([@gitKrystan](https://github.com/gitKrystan))\n"
+  "description": "\n\n\n\n"
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2026-11-17)
 
 * ember-sortable 5.5.2 (patch)
